@@ -1,0 +1,90 @@
+.container {
+  padding: 12px 20px 16px;
+  flex-shrink: 0;
+}
+
+.box {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-input);
+  border-radius: var(--radius-lg);
+  padding: 8px 12px;
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  transition: border-color 0.2s;
+}
+
+.box:focus-within {
+  border-color: rgba(99,102,241,0.5);
+}
+
+.textarea {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--text-primary);
+  font-size: 14px;
+  resize: none;
+  font-family: inherit;
+  line-height: 1.6;
+  max-height: 160px;
+  overflow-y: auto;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.iconBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 6px;
+  border-radius: var(--radius-sm);
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  transition: background 0.12s;
+}
+
+.iconBtn:hover { background: var(--bg-hover); }
+
+.sendBtn {
+  padding: 6px 14px;
+  background: var(--border-input);
+  color: var(--text-muted);
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 13px;
+  cursor: not-allowed;
+  font-family: inherit;
+  transition: all 0.2s;
+}
+
+.sendActive {
+  background: linear-gradient(135deg, var(--accent), var(--accent-hover));
+  color: #fff;
+  cursor: pointer;
+  box-shadow: 0 2px 8px var(--accent-glow);
+}
+
+.hint {
+  color: var(--text-muted);
+  font-size: 11px;
+  margin-top: 6px;
+  text-align: center;
+}
+
+.kbd {
+  background: var(--border);
+  padding: 1px 5px;
+  border-radius: 3px;
+  font-size: 10px;
+  font-family: inherit;
+}

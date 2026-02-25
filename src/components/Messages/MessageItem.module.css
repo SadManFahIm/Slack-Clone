@@ -1,0 +1,136 @@
+.wrap {
+  display: flex;
+  gap: 10px;
+  padding: 3px 6px;
+  border-radius: 8px;
+  margin-top: 10px;
+  position: relative;
+  transition: background 0.1s;
+}
+
+.wrap:hover { background: rgba(255,255,255,0.02); }
+.compact { margin-top: 1px; }
+
+/* Avatar column */
+.avatarCol {
+  width: 36px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.compactTime {
+  font-size: 10px;
+  color: transparent;
+  padding-top: 4px;
+  white-space: nowrap;
+}
+
+.wrap:hover .compactTime { color: var(--text-muted); }
+
+/* Body */
+.body { flex: 1; min-width: 0; }
+
+.meta {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 3px;
+}
+
+.author {
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--text-primary);
+}
+
+.ownAuthor { color: var(--text-own); }
+
+.time {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.content {
+  font-size: 14px;
+  color: #d1d5db;
+  line-height: 1.6;
+  word-break: break-word;
+}
+
+/* Reactions */
+.reactions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 5px;
+}
+
+.reaction {
+  background: rgba(99,102,241,0.12);
+  border: 1px solid rgba(99,102,241,0.25);
+  border-radius: 6px;
+  padding: 2px 8px;
+  cursor: pointer;
+  font-size: 12px;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  transition: background 0.12s;
+  font-family: inherit;
+}
+
+.reaction:hover { background: rgba(99,102,241,0.25); }
+.reaction span { font-weight: 600; }
+
+/* Hover Actions */
+.actions {
+  position: absolute;
+  right: 8px;
+  top: -14px;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-input);
+  border-radius: 8px;
+  padding: 3px 4px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  animation: fadeIn 0.1s ease;
+  z-index: 10;
+}
+
+.actionBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 3px 5px;
+  border-radius: 4px;
+  font-size: 14px;
+  transition: background 0.12s;
+}
+
+.actionBtn:hover { background: var(--border-input); }
+
+.divider {
+  width: 1px;
+  height: 18px;
+  background: var(--border-input);
+  margin: 0 2px;
+}
+
+.replyBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 3px 6px;
+  border-radius: 4px;
+  font-size: 11px;
+  color: var(--text-secondary);
+  font-family: inherit;
+  transition: background 0.12s;
+}
+
+.replyBtn:hover { background: var(--border-input); }
